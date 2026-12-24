@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3LTL47SJ8C.com.legitimateapps.dulcet", "3LTL47SJ8C.com.legitimateapps.dulcet.dev"],
+        "components": [{ "/": "/song/*", "comment": "A song somebody sent. Everything about it is after the #." }]
+      }
+    ]
+  }
+}

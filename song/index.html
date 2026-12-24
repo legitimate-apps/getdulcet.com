@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A song in Dulcet</title>
+<meta name="description" content="Somebody sent you a song. It opens in Dulcet, a music player for your own music server.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0c1f1d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dulcet">
+<meta property="og:title" content="A song in Dulcet">
+<meta property="og:description" content="Somebody sent you a song. It opens in Dulcet, a music player for your own music server.">
+<meta property="og:url" content="https://getdulcet.com/song/">
+<meta property="og:image" content="https://getdulcet.com/assets/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>[hidden]{display:none!important}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/icon-256.png" alt="" width="30" height="30"><span>Dulcet</span></a>
+  <nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="https://github.com/legitimate-apps/dulcet">GitHub</a></nav>
+</header>
+<main class="prose center">
+  <p style="color:var(--muted);margin:0 0 10px">Somebody sent you a song</p>
+  <h1 id="title">A song in Dulcet</h1>
+  <p class="lede" id="artist" style="margin:0 auto" hidden></p>
+  <p style="margin:28px 0"><a class="btn primary" id="open" href="/" hidden>Open in Dulcet</a></p>
+  <p style="color:var(--muted)">Dulcet plays the music on your own server. <a href="/">What is Dulcet?</a></p>
+</main>
+<script>
+// The song is named after the #, which a browser never sends to a website. It is only shown here, as plain text.
+(function () {
+  try {
+    var song = new URLSearchParams(location.hash.slice(1));
+    var title = (song.get('t') || '').slice(0, 200), artist = (song.get('a') || '').slice(0, 200);
+    if (song.get('v') !== '1' || !title) return;
+    document.getElementById('title').textContent = title;
+    document.title = title + ' \u00b7 Dulcet';
+    if (artist) { var a = document.getElementById('artist'); a.textContent = artist; a.hidden = false; }
+    var open = document.getElementById('open');
+    open.href = (song.get('x') === 'dev' ? 'dulcet-dev' : 'dulcet') + '://song/' + location.hash;
+    open.hidden = false;
+  } catch (e) {}
+})();
+</script>
+<footer>
+  <div class="row">
+    <div class="links"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="https://github.com/legitimate-apps/dulcet">Source code</a></div>
+    <div>&copy; 2026 Legitimate LLC</div>
+  </div>
+</footer>
+</div>
+</body>
+</html>

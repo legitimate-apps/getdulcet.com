@@ -3,7 +3,10 @@
     "details": [
       {
         "appIDs": ["3LTL47SJ8C.com.legitimateapps.dulcet", "3LTL47SJ8C.com.legitimateapps.dulcet.dev"],
-        "components": [{ "/": "/song/*", "comment": "A song somebody sent. Everything about it is after the #." }]
+        "components": [
+          { "/": "/song/*", "comment": "A song somebody sent. Everything about it is after the #." },
+          { "/": "/join/*", "comment": "A new device's code, read by the phone's own camera. Everything about it is after the #." }
+        ]
       }
     ]
   }

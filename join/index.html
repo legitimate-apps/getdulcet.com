@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Let a new device into Dulcet</title>
-<meta name="description" content="Dulcet plays the music on your own server. To let a new device in, scan its code with Dulcet on a phone that’s already signed in.">
+<title>Scan it with Dulcet</title>
+<meta name="description" content="A new TV or computer with Dulcet shows this code. Open Dulcet on a phone that’s signed in, tap Add a Device and scan the code again.">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0c1f1d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dulcet">
-<meta property="og:title" content="Let a new device into Dulcet">
-<meta property="og:description" content="Dulcet plays the music on your own server. To let a new device in, scan its code with Dulcet on a phone that’s already signed in.">
+<meta property="og:title" content="Scan it with Dulcet">
+<meta property="og:description" content="A new TV or computer with Dulcet shows this code. Open Dulcet on a phone that’s signed in, tap Add a Device and scan the code again.">
 <meta property="og:url" content="https://getdulcet.com/join/">
 <meta property="og:image" content="https://getdulcet.com/assets/icon-512.png">
 <meta name="twitter:card" content="summary">
@@ -26,17 +26,27 @@
   <a class="brand" href="/"><img src="/assets/icon-256.png" alt="" width="30" height="30"><span>Dulcet</span></a>
   <nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="https://github.com/legitimate-apps/dulcet">GitHub</a></nav>
 </header>
-<main class="prose center">
-  <h1>This code lets a new device into Dulcet</h1>
-  <p class="lede" style="margin:0 auto">Scan it with a phone where Dulcet is already signed in.</p>
-  <ol style="text-align:left;max-width:30em;margin:28px auto">
-    <li>Open Dulcet on that phone.</li>
-    <li>Open Account and choose <strong>Add a Device</strong>.</li>
-    <li>Choose <strong>Scan Its Code</strong> and point the phone at the new device’s screen.</li>
-  </ol>
-  <p>Not signed in anywhere yet? On the new device, enter your music server’s address, your username and your password.</p>
-  <p style="color:var(--muted)">This website doesn’t see the code: your browser keeps it to itself. The page has no scripts and no statistics. GitHub, which hosts the site, may log your IP address.</p>
-  <p style="color:var(--muted)">Dulcet plays the music on your own server. <a href="/">What is Dulcet?</a></p>
+<main class="join">
+  <!-- A drawing, on purpose without a square anybody could scan or digits anybody could type. -->
+  <svg class="draw" viewBox="0 0 342 236" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4a45"/><stop offset="1" stop-color="#102a27"/></linearGradient></defs>
+<path d="M112 196h92M158 178v18" stroke="#3f5f5a" stroke-width="7" stroke-linecap="round"/>
+<rect x="4" y="6" width="304" height="172" rx="16" fill="url(#s)" stroke="#3f5f5a" stroke-width="5"/>
+<g transform="translate(40 55)" color="#a9bdb8"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="30" height="30" rx="8"/><rect x="44" y="0" width="30" height="30" rx="8"/><rect x="0" y="44" width="30" height="30" rx="8"/><path d="M46 46h9M66 46h8M46 60v14M60 60h14M60 74h0M74 74h0"/></g></g>
+<path d="M142 72h92M142 92h64" stroke="#3f5f5a" stroke-width="9" stroke-linecap="round"/>
+<path d="M112 128C150 158 190 160 226 150" fill="none" stroke="#e8b45f" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 10"/>
+<rect x="232" y="68" width="92" height="160" rx="20" fill="#0c1f1d" stroke="#eef3f1" stroke-width="5"/>
+<path d="M266 80h24" stroke="#3f5f5a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="278" cy="148" r="27" fill="#e8b45f"/><path d="M266 149l8.500 8.500 16-18" fill="none" stroke="#1a1407" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 200h36" stroke="#3f5f5a" stroke-width="7" stroke-linecap="round"/>
+</svg>
+  <div>
+    <h1>Scan it with Dulcet</h1>
+    <p class="lede">The code is from Dulcet, the app that plays your own music. Open it on a phone that’s signed in, tap <strong>Add a Device</strong> and scan again.</p>
+    <a class="btn primary" href="dulcet://join/">Open Dulcet</a>
+    <a class="btn other" href="/">I don’t have it yet</a>
+    <p class="note">The code never leaves your phone.</p>
+  </div>
 </main>
 <footer>
   <div class="row">

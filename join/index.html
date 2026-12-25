@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Scan it with Dulcet</title>
-<meta name="description" content="A new TV or computer with Dulcet shows this code. Open Dulcet on a phone that’s signed in, tap Add a Device and scan the code again.">
+<title>Sign in your new device</title>
+<meta name="description" content="Your TV or computer shows this code because Dulcet, the app that plays your own music, is new on it. Open Dulcet here to sign that device in.">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0c1f1d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dulcet">
-<meta property="og:title" content="Scan it with Dulcet">
-<meta property="og:description" content="A new TV or computer with Dulcet shows this code. Open Dulcet on a phone that’s signed in, tap Add a Device and scan the code again.">
+<meta property="og:title" content="Sign in your new device">
+<meta property="og:description" content="Your TV or computer shows this code because Dulcet, the app that plays your own music, is new on it. Open Dulcet here to sign that device in.">
 <meta property="og:url" content="https://getdulcet.com/join/">
 <meta property="og:image" content="https://getdulcet.com/assets/icon-512.png">
 <meta name="twitter:card" content="summary">
@@ -41,9 +41,9 @@
 <path d="M260 200h36" stroke="#3f5f5a" stroke-width="7" stroke-linecap="round"/>
 </svg>
   <div>
-    <h1>Scan it with Dulcet</h1>
-    <p class="lede">The code is from Dulcet, the app that plays your own music. Open it on a phone that’s signed in, tap <strong>Add a Device</strong> and scan again.</p>
-    <a class="btn primary" href="dulcet://join/">Open Dulcet</a>
+    <h1>Sign in your new device</h1>
+    <p class="lede">Your TV or computer shows this code because Dulcet, the app that plays your own music, is new on it. Open Dulcet here to sign that device in.</p>
+    <a class="btn primary" id="open" href="dulcet://join/">Open Dulcet</a>
     <a class="btn other" href="/">I don’t have it yet</a>
     <p class="note">The code never leaves your phone.</p>
   </div>
@@ -55,5 +55,9 @@
   </div>
 </footer>
 </div>
+<script>
+// The code stands after the #, which a browser never sends to a website. The button only hands it on to the app on this phone.
+if (/^#q1\.[\w-]+$/.test(location.hash)) document.getElementById('open').href = 'dulcet://join/' + location.hash;
+</script>
 </body>
 </html>

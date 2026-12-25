@@ -72,7 +72,7 @@ h2{font-size:clamp(26px,3.2vw,32px);line-height:1.2;letter-spacing:-.01em;margin
 /* Behind the code on a new device: a drawing, one sentence, one button */
 .join{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:64px;align-items:center;padding:72px 0 96px}
 .join .draw{display:block;width:100%;overflow:visible}
-.join h1{font-size:clamp(35px,4.4vw,50px);letter-spacing:-.025em;margin:0 0 12px}
+.join h1{text-wrap:balance;font-size:clamp(35px,4.4vw,50px);letter-spacing:-.025em;margin:0 0 12px}
 .join .lede strong{color:var(--ink)}
 .join .btn{display:block;text-align:center;font-size:18px;max-width:420px}
 .join .btn.primary{padding:16px;margin-top:28px}
